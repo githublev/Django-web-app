@@ -1,0 +1,343 @@
+Found 6 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+..EEE.
+======================================================================
+ERROR: test_create_proyecto (gestion.tests.ViewTests.test_create_proyecto)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\defaulttags.py", line 1026, in find_library
+    return parser.libraries[name]
+           ~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'django_bootstrap5'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\gestion\tests.py", line 41, in test_create_proyecto
+    self.assertRedirects(response, reverse('home'))
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\testcases.py", line 548, in assertRedirects
+    redirect_response = response.client.get(
+        path,
+    ...<3 lines>...
+        **extra,
+    )
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 927, in get
+    response = super().get(path, data=data, secure=secure, headers=headers, **extra)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 457, in get
+    return self.generic(
+           ~~~~~~~~~~~~^
+        "GET",
+        ^^^^^^
+    ...<6 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 609, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 891, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 738, in check_exception
+    raise exc_value
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 175, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\utils.py", line 112, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loader_tags.py", line 132, in render
+    compiled_parent = self.get_parent(context)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loader_tags.py", line 129, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loader_tags.py", line 107, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\engine.py", line 157, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+        contents,
+    ...<2 lines>...
+        self.engine,
+    )
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 200, in compile_nodelist
+    return parser.parse()
+           ~~~~~~~~~~~~^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 513, in parse
+    raise self.error(token, e)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 511, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\defaulttags.py", line 1088, in load
+    lib = find_library(parser, name)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\defaulttags.py", line 1028, in find_library
+    raise TemplateSyntaxError(
+    ...<5 lines>...
+    )
+django.template.exceptions.TemplateSyntaxError: 'django_bootstrap5' is not a registered tag library. Must be one of:
+admin_list
+admin_modify
+admin_urls
+bootstrap5
+cache
+i18n
+l10n
+log
+static
+tz
+
+======================================================================
+ERROR: test_home_view_authenticated (gestion.tests.ViewTests.test_home_view_authenticated)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\defaulttags.py", line 1026, in find_library
+    return parser.libraries[name]
+           ~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'django_bootstrap5'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\gestion\tests.py", line 30, in test_home_view_authenticated
+    response = self.client.get(reverse('home'))
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 927, in get
+    response = super().get(path, data=data, secure=secure, headers=headers, **extra)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 457, in get
+    return self.generic(
+           ~~~~~~~~~~~~^
+        "GET",
+        ^^^^^^
+    ...<6 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 609, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 891, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 738, in check_exception
+    raise exc_value
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 175, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\utils.py", line 112, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 1005, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 966, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loader_tags.py", line 132, in render
+    compiled_parent = self.get_parent(context)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loader_tags.py", line 129, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loader_tags.py", line 107, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\engine.py", line 157, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+        contents,
+    ...<2 lines>...
+        self.engine,
+    )
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 200, in compile_nodelist
+    return parser.parse()
+           ~~~~~~~~~~~~^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 513, in parse
+    raise self.error(token, e)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 511, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\defaulttags.py", line 1088, in load
+    lib = find_library(parser, name)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\defaulttags.py", line 1028, in find_library
+    raise TemplateSyntaxError(
+    ...<5 lines>...
+    )
+django.template.exceptions.TemplateSyntaxError: 'django_bootstrap5' is not a registered tag library. Must be one of:
+admin_list
+admin_modify
+admin_urls
+bootstrap5
+cache
+i18n
+l10n
+log
+static
+tz
+
+======================================================================
+ERROR: test_home_view_unauthenticated (gestion.tests.ViewTests.test_home_view_unauthenticated)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\defaulttags.py", line 1026, in find_library
+    return parser.libraries[name]
+           ~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'django_bootstrap5'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\gestion\tests.py", line 37, in test_home_view_unauthenticated
+    self.assertRedirects(response, f"{reverse('login')}?next={reverse('home')}")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\testcases.py", line 548, in assertRedirects
+    redirect_response = response.client.get(
+        path,
+    ...<3 lines>...
+        **extra,
+    )
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 927, in get
+    response = super().get(path, data=data, secure=secure, headers=headers, **extra)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 457, in get
+    return self.generic(
+           ~~~~~~~~~~~~^
+        "GET",
+        ^^^^^^
+    ...<6 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 609, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 891, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\test\client.py", line 738, in check_exception
+    raise exc_value
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\backends\django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\engine.py", line 175, in get_template
+    template, origin = self.find_template(template_name)
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\engine.py", line 157, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+        contents,
+    ...<2 lines>...
+        self.engine,
+    )
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 200, in compile_nodelist
+    return parser.parse()
+           ~~~~~~~~~~~~^^
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 513, in parse
+    raise self.error(token, e)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 511, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\loader_tags.py", line 293, in do_extends
+    nodelist = parser.parse()
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 513, in parse
+    raise self.error(token, e)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\base.py", line 511, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\defaulttags.py", line 1088, in load
+    lib = find_library(parser, name)
+  File "C:\Users\karoj\Music\python projects\curso\proyecto_modulo6\venv\Lib\site-packages\django\template\defaulttags.py", line 1028, in find_library
+    raise TemplateSyntaxError(
+    ...<5 lines>...
+    )
+django.template.exceptions.TemplateSyntaxError: 'django_bootstrap5' is not a registered tag library. Must be one of:
+admin_list
+admin_modify
+admin_urls
+bootstrap5
+cache
+i18n
+l10n
+log
+static
+tz
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.484s
+
+FAILED (errors=3)
+Destroying test database for alias 'default'...

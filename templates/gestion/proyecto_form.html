@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load bootstrap5 %}
+
+{% block title %}
+    {% if object %}Editar Proyecto{% else %}Nuevo Proyecto{% endif %} - Gestión
+{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card mt-4 shadow-sm">
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0">{% if object %}Editar Proyecto{% else %}Crear Nuevo Proyecto{% endif %}</h4>
+            </div>
+            <div class="card-body">
+                <form method="post">
+                    {% csrf_token %}
+                    {% bootstrap_form form %}
+                    <div class="mt-4">
+                        <button type="submit" class="btn btn-primary">Guardar</button>
+                        <a href="{% if object %}{% url 'proyecto_detail' object.pk %}{% else %}{% url 'home' %}{% endif %}" class="btn btn-secondary">Cancelar</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load bootstrap5 %}
+
+{% block title %}Registro - Gestión{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <div class="card mt-5 shadow-sm">
+            <div class="card-header bg-success text-white">
+                <h4 class="mb-0 text-center">Registro de Usuario</h4>
+            </div>
+            <div class="card-body">
+                <form method="post">
+                    {% csrf_token %}
+                    {% bootstrap_form form layout='horizontal' %}
+                    <div class="d-grid mt-4">
+                        <button type="submit" class="btn btn-success">Registrarse</button>
+                    </div>
+                </form>
+                <div class="mt-3 text-center">
+                    ¿Ya tienes cuenta? <a href="{% url 'login' %}">Inicia Sesión aquí</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
